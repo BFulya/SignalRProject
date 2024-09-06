@@ -10,9 +10,9 @@ using System.Threading.Tasks;
 
 namespace SignalR.DataAccessLayer.EntityFramework
 {
-    public class EfAbutDal : GenericRepository<About>, IAboutDal
+    public class EfAboutDal : GenericRepository<About>, IAboutDal
     {
-        public EfAbutDal(SignalRContext context) : base(context)
+        public EfAboutDal(SignalRContext context) : base(context)
         {
         }
     }
